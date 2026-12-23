@@ -51,7 +51,5 @@ struct MainButton: View {
 }
 
 #Preview {
-    MainButton("DAMN", iconName: "bookmark.fill") {
-        print("lmao")
-    }
+    MainButton("Save", iconName: "bookmark.fill") {}
 }

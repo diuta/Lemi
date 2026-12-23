@@ -24,7 +24,6 @@ struct RecipeStepsSection: View {
                                 .font(Font.AppTheme.boldRegular)
                                 .foregroundColor(Color.AppTheme.darkYellow)
                                 .frame(maxHeight: .infinity)
-                                //.background(Color.AppTheme.darkYellow)
                             Divider()
                                 .overlay(Color.AppTheme.mainBackground)
                                 .frame(maxWidth: 20)

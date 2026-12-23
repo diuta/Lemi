@@ -53,7 +53,6 @@ struct IngredientList: View {
                 }
             }
         }
-        //.padding(.horizontal, 20)
     }
 }
 
@@ -124,29 +123,6 @@ struct AlternativeIngredientRow: View {
         Divider()
             .overlay(Color.AppTheme.darkYellow.opacity(0.5))
     }
-    //        .background(
-    //            RoundedRectangle(cornerRadius: 12, style: .continuous)
-    //                .fill(
-    //                    Color.AppTheme.darkPink.opacity(0.7)
-    //                )
-    //        )
-    // .padding(.top, 15)
-    //.offset(x: dragOffset)
-    //        .gesture(
-    //            dragOffset(){
-    //                .onChanged { gesture in
-    //                    dragOffset = gesture.translation.width
-    //                }
-    //                .onEnded { gesture in
-    //                    if abs(gesture.translation.width) > 80 {
-    //                        showingAlternative.toggle()
-    //                    }
-    //                    withAnimation(.spring(response: 0.3, dampingFraction: 0.6))
-    //                    {
-    //                        dragOffset = 0
-    //                    }
-    //                }
-    //        )
 }
 
 
